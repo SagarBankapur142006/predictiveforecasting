@@ -1,0 +1,18 @@
+{
+    "raw_total_rows": 1170,
+    "valid_observed_days": 720,
+    "interpolated_days": 355,
+    "continuous_days": 1075,
+    "start_date": "2023-01-12",
+    "end_date": "2025-12-21",
+    "hhs_care_mean": 6062.71,
+    "hhs_care_max": 11516.0,
+    "hhs_care_min": 1972.0,
+    "hhs_care_latest": 2484.0,
+    "hhs_discharged_mean": 182.69,
+    "hhs_discharged_max": 505.0,
+    "hhs_discharged_latest": 14.0,
+    "net_pressure_mean": -54.76,
+    "p75_care_threshold": 8006.0,
+    "p90_care_threshold": 9771.0
+}
